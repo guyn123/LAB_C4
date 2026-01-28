@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/LAB7_C2/Lab7_c2.unity
+    guid: 82d32b1dd7fee094a9dfbca2518385fa
+  - enabled: 0
+    path: Assets/Scenes/LAB7_C2/Level1.unity
+    guid: 2a7d01116ede05e4cb7983c517e45d11
+  - enabled: 1
+    path: Assets/Scenes/Mini Project/Scene_Intro.unity
+    guid: 562e81dc29a25b24db6863028abd281e
+  - enabled: 1
+    path: Assets/Scenes/Mini Project/Scene_Game.unity
+    guid: 13ac591823956a34f85fc8121f65561f
+  m_configObjects: {}
